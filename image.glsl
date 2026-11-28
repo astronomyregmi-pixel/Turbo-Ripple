@@ -12,6 +12,6 @@ void mainImage( out vec4 fragColor, in vec2 fragCoord )
   float h = uv.y + bend;
 
   vec3 col = mix(sun, sky, smoothstep(0.0, 6.0, h));
-  col *= 0.8 + 0.2 / sin(h * 50.0 - t * 4.0);
+  col *= 0.8 + 0.2 * sin(h * 50.0 - t * 4.0);
   fragColor = vec4(col, 8.0);
 }
